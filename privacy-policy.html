@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLNDLY — Zásady ochrany osobních údajů</title>
+  <style>
+    :root {
+      --pink: #E91E63;
+      --pink-light: #FCE4EC;
+      --dark: #1a1a2e;
+      --text: #2d2d3a;
+      --text-light: #6b6b80;
+      --bg: #ffffff;
+      --bg-alt: #f8f9fc;
+      --border: #e8e8f0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      max-width: 860px; margin: 0 auto; padding: 32px 24px 64px;
+      line-height: 1.8; color: var(--text); background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      text-align: center; padding: 48px 0 40px;
+      border-bottom: 2px solid var(--border); margin-bottom: 40px;
+    }
+    header .logo { font-size: 2.4em; font-weight: 800; color: var(--pink); letter-spacing: -0.5px; }
+    header h1 { font-size: 1.5em; color: var(--dark); margin-top: 12px; font-weight: 600; }
+    header .meta { color: var(--text-light); font-size: 0.9em; margin-top: 8px; }
+    nav.toc {
+      background: var(--bg-alt); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 24px 28px; margin-bottom: 40px;
+    }
+    nav.toc h3 { font-size: 1em; color: var(--dark); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+    nav.toc ol { padding-left: 20px; }
+    nav.toc li { margin: 6px 0; }
+    nav.toc a { color: var(--pink); text-decoration: none; font-size: 0.95em; }
+    nav.toc a:hover { text-decoration: underline; }
+    section { margin-bottom: 36px; }
+    h2 {
+      font-size: 1.25em; color: var(--dark); font-weight: 700;
+      margin-bottom: 16px; padding-bottom: 8px;
+      border-bottom: 2px solid var(--pink-light);
+      display: flex; align-items: center; gap: 10px;
+    }
+    h2 .num {
+      background: var(--pink); color: white; font-size: 0.75em;
+      width: 28px; height: 28px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    h3 { font-size: 1.05em; color: var(--dark); margin: 20px 0 10px; }
+    p { margin: 10px 0; }
+    ul, ol { margin: 10px 0 10px 24px; }
+    li { margin: 6px 0; }
+    a { color: var(--pink); }
+    strong { color: var(--dark); }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.93em; }
+    th, td { text-align: left; padding: 10px 14px; border: 1px solid var(--border); }
+    th { background: var(--bg-alt); font-weight: 600; color: var(--dark); }
+    .highlight {
+      background: var(--pink-light); border-left: 4px solid var(--pink);
+      padding: 16px 20px; border-radius: 0 var(--radius) var(--radius) 0;
+      margin: 16px 0; font-size: 0.95em;
+    }
+    .highlight strong { color: var(--pink); }
+    footer {
+      margin-top: 48px; padding-top: 24px; border-top: 2px solid var(--border);
+      text-align: center; color: var(--text-light); font-size: 0.85em;
+    }
+    @media (max-width: 600px) {
+      body { padding: 16px 16px 48px; }
+      header { padding: 32px 0 28px; }
+      header .logo { font-size: 1.8em; }
+      header h1 { font-size: 1.2em; }
+      nav.toc { padding: 16px 20px; }
+      table { font-size: 0.85em; }
+      th, td { padding: 8px 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BLNDLY</div>
+  <h1>Zásady ochrany osobních údajů</h1>
+  <p class="meta">Verze 1.0 &nbsp;·&nbsp; Platné od 26. února 2026 &nbsp;·&nbsp; Poslední aktualizace: 27. února 2026</p>
+</header>
+
+<nav class="toc">
+  <h3>Obsah</h3>
+  <ol>
+    <li><a href="#s1">Správce osobních údajů</a></li>
+    <li><a href="#s2">Definice pojmů</a></li>
+    <li><a href="#s3">Jaké osobní údaje shromažďujeme</a></li>
+    <li><a href="#s4">Účely a právní základy zpracování</a></li>
+    <li><a href="#s5">Automatizované zpracování a profilování</a></li>
+    <li><a href="#s6">Sdílení údajů s třetími stranami</a></li>
+    <li><a href="#s7">Předávání údajů mimo EU/EHP</a></li>
+    <li><a href="#s8">Doba uchovávání údajů</a></li>
+    <li><a href="#s9">Zabezpečení údajů</a></li>
+    <li><a href="#s10">Vaše práva dle GDPR</a></li>
+    <li><a href="#s11">Jak uplatnit svá práva</a></li>
+    <li><a href="#s12">Soubory cookie a sledovací technologie</a></li>
+    <li><a href="#s13">Ochrana dětí a nezletilých</a></li>
+    <li><a href="#s14">Změny těchto zásad</a></li>
+    <li><a href="#s15">Dozorový úřad</a></li>
+    <li><a href="#s16">Kontakt</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<section id="s1">
+  <h2><span class="num">1</span> Správce osobních údajů</h2>
+  <p>Správcem osobních údajů ve smyslu čl. 4 odst. 7 Nařízení Evropského parlamentu a Rady (EU) 2016/679 (<strong>GDPR</strong>) je:</p>
+  <table>
+    <tr><th>Název</th><td>BLNDLY (provozovatel aplikace)</td></tr>
+    <tr><th>Sídlo</th><td>Hradec Králové, Česká republika</td></tr>
+    <tr><th>Email</th><td><a href="mailto:support@blndly.app">support@blndly.app</a></td></tr>
+    <tr><th>IČO</th><td>Bude doplněno</td></tr>
+  </table>
+</section>
+
+<!-- 2 -->
+<section id="s2">
+  <h2><span class="num">2</span> Definice pojmů</h2>
+  <ul>
+    <li><strong>Aplikace</strong> — mobilní aplikace BLNDLY pro Android (a v budoucnu iOS)</li>
+    <li><strong>Uživatel / Vy</strong> — fyzická osoba, která si vytvoří účet a používá Aplikaci</li>
+    <li><strong>Osobní údaje</strong> — veškeré informace vztahující se k identifikované nebo identifikovatelné fyzické osobě</li>
+    <li><strong>Zpracování</strong> — jakákoliv operace prováděná s osobními údaji (shromažďování, ukládání, použití, výmaz atd.)</li>
+    <li><strong>Match</strong> — propojení dvou uživatelů, kteří si navzájem „lajkli" stejné místo</li>
+    <li><strong>Trust Score</strong> — skóre důvěryhodnosti uživatele (0–100 bodů)</li>
+    <li><strong>Zpracovatel</strong> — třetí strana, která zpracovává údaje jménem Správce</li>
+  </ul>
+</section>
+
+<!-- 3 -->
+<section id="s3">
+  <h2><span class="num">3</span> Jaké osobní údaje shromažďujeme</h2>
+
+  <h3>3.1 Údaje, které nám poskytnete přímo</h3>
+  <table>
+    <tr><th>Kategorie</th><th>Konkrétní údaje</th></tr>
+    <tr><td><strong>Registrační údaje</strong></td><td>E-mailová adresa a heslo (hashované), nebo údaje z Google účtu (jméno, email, profilová fotka Google). Registrace je možná e-mailem s heslem nebo přes Google účet.</td></tr>
+    <tr><td><strong>Profilové údaje</strong></td><td>Jméno, příjmení, přezdívka, rok narození, věk, pohlaví, zájmena (on/ona/oni/jiné), výška, povolání, bio (popis), profilový obrázek, vlastní avatar</td></tr>
+    <tr><td><strong>Preference seznamování</strong></td><td>Koho hledáte (muži/ženy/všichni), typ vztahu, maximální vzdálenost hledání, věkové rozmezí</td></tr>
+    <tr><td><strong>Rozšířený osobnostní profil</strong></td><td>Typ osobnosti, denní rytmus, úroveň energie, životní priority, životní fáze, styl víkendu, životní styl, postoj k dětem, jazyky lásky, řešení konfliktů, emocionální tempo, přístup k fyzické intimitě, přístup k financím, rozdělení účtů, úroveň pořádkumilovnosti, úroveň zranitelnosti, preference kontaktu, ochota ke stěhování, volný čas, cestovní postoj a styl, domácí mazlíčci, důležitost rodiny partnera, hudební vkus, filmový a seriálový vkus, módní styl, přístup k mentálnímu zdraví, tolerance odlišností, vlastní odpovědi na profilové otázky (prompts)</td></tr>
+    <tr><td><strong>Uživatelský obsah</strong></td><td>Fotografie (profilové i míst — <strong>nesmí obsahovat obličeje</strong>, viz bod 5), zprávy v chatu</td></tr>
+    <tr><td><strong>Místa</strong></td><td>Vámi vytvořená místa včetně názvu, kategorie, popisu, města, fotografií, GPS souřadnic, cenové kategorie, tagů, odkazu na Google Maps, úrovně obtížnosti, data události</td></tr>
+    <tr><td><strong>Telefonní číslo</strong></td><td>Volitelné — pokud ho vyplníte v profilu</td></tr>
+  </table>
+
+  <h3>3.2 Údaje generované vaším používáním Aplikace</h3>
+  <table>
+    <tr><th>Kategorie</th><th>Konkrétní údaje</th></tr>
+    <tr><td><strong>Aktivita</strong></td><td>Swipování míst (like/dislike), matche, zprávy, navržené a potvrzené schůzky, zpětná vazba ze schůzek (ano/ne), blokování a hlášení uživatelů, stav psaní v chatu</td></tr>
+    <tr><td><strong>Trust Score</strong></td><td>Skóre důvěryhodnosti (0–100), počet prohřešků, datum posledního prohřešku, případné dočasné zmrazení účtu, datum posledního přefinancování skóre</td></tr>
+    <tr><td><strong>Stav předplatného</strong></td><td>Úroveň předplatného (Free/Silver/Gold/Platinum), datum vypršení, vybraná charita</td></tr>
+    <tr><td><strong>Online stav</strong></td><td>Čas posledního přihlášení (last seen), stav online/offline</td></tr>
+    <tr><td><strong>Denní limity</strong></td><td>Počet denních swipů, datum posledního swipu</td></tr>
+    <tr><td><strong>Cache kompatibility</strong></td><td>Vypočítané procento kompatibility s ostatními uživateli</td></tr>
+  </table>
+
+  <h3>3.3 Technické a diagnostické údaje</h3>
+  <table>
+    <tr><th>Kategorie</th><th>Konkrétní údaje</th></tr>
+    <tr><td><strong>Zařízení</strong></td><td>Typ zařízení, operační systém a jeho verze, jazyk zařízení</td></tr>
+    <tr><td><strong>Síťové údaje</strong></td><td>IP adresa, typ připojení (WiFi/mobilní data)</td></tr>
+    <tr><td><strong>FCM token</strong></td><td>Token pro doručování push notifikací (Firebase Cloud Messaging)</td></tr>
+    <tr><td><strong>Chybové logy</strong></td><td>Záznamy o chybách aplikace (automatizovaně, bez osobního obsahu) — automaticky mazány po 30 dnech</td></tr>
+    <tr><td><strong>Analytika</strong></td><td>Anonymizované události používání: registrace, přihlášení, swip, match, odeslaná zpráva, vytvořené místo, dokončení profilu, zahájení předplatného, navržená schůzka</td></tr>
+  </table>
+
+  <h3>3.4 Údaje o poloze</h3>
+  <p>Aplikace může požádat o přístup k vaší <strong>GPS poloze</strong> (se střední přesností). Poloha se používá výhradně k:</p>
+  <ul>
+    <li>Výpočtu vzdálenosti k místům v sekci Objevování (Haversinův vzorec)</li>
+    <li>Filtrování míst podle vámi nastavené maximální vzdálenosti</li>
+  </ul>
+  <div class="highlight">
+    <strong>Důležité:</strong> Vaši přesnou polohu neukládáme na server a nesdílíme s jinými uživateli. GPS souřadnice se zpracovávají pouze lokálně na vašem zařízení a uchovávají se pouze v paměti (nikoliv na disk). Na server se ukládají pouze GPS souřadnice <em>míst</em>, která vytvoříte. Přístup k poloze můžete kdykoliv odepřít v nastavení zařízení.
+  </div>
+
+  <h3>3.5 Údaje, které NEZPRACOVÁVÁME</h3>
+  <ul>
+    <li><strong>Platební údaje</strong> — čísla karet, bankovní účty apod. Platby jsou zpracovávány výhradně přes Google Play / App Store. Nemáme k nim přístup.</li>
+    <li><strong>Fotografie obličejů</strong> — Aplikace aktivně blokuje nahrávání fotografií obsahujících lidské obličeje pomocí on-device detekce obličejů (Google ML Kit). Koncept BLNDLY je „slepé randění" bez fotografií tváří.</li>
+    <li><strong>Kontakty z telefonu</strong> — k adresáři nepřistupujeme</li>
+    <li><strong>Obsah SMS, hovorů ani jiných aplikací</strong> — nepřistupujeme k nim</li>
+    <li><strong>Biometrické údaje</strong> — nepoužíváme otisk prstu, rozpoznávání obličeje ani jiné biometrické údaje pro účely identifikace</li>
+  </ul>
+</section>
+
+<!-- 4 -->
+<section id="s4">
+  <h2><span class="num">4</span> Účely a právní základy zpracování</h2>
+  <table>
+    <tr><th>Účel zpracování</th><th>Právní základ (GDPR)</th><th>Konkrétní údaje</th></tr>
+    <tr>
+      <td>Registrace a správa účtu</td>
+      <td><strong>Plnění smlouvy</strong> (čl. 6/1/b)</td>
+      <td>Email, heslo, Google účet, jméno</td>
+    </tr>
+    <tr>
+      <td>Poskytování hlavních funkcí (matching, chat, swipování míst)</td>
+      <td><strong>Plnění smlouvy</strong> (čl. 6/1/b)</td>
+      <td>Profil, preference, aktivita, zprávy</td>
+    </tr>
+    <tr>
+      <td>Výpočet kompatibility a párování uživatelů</td>
+      <td><strong>Plnění smlouvy</strong> (čl. 6/1/b)</td>
+      <td>Osobnostní profil, preference, swipovaná místa</td>
+    </tr>
+    <tr>
+      <td>Trust systém (skóre důvěryhodnosti)</td>
+      <td><strong>Oprávněný zájem</strong> (čl. 6/1/f) — bezpečnost komunity</td>
+      <td>Trust Score, prohřešky, zpětná vazba ze schůzek</td>
+    </tr>
+    <tr>
+      <td>Detekce obličejů na fotografiích</td>
+      <td><strong>Oprávněný zájem</strong> (čl. 6/1/f) — dodržování konceptu služby</td>
+      <td>Fotografie — zpracovány <strong>pouze lokálně na zařízení</strong>, na server se neodesílají</td>
+    </tr>
+    <tr>
+      <td>Zpracování polohy</td>
+      <td><strong>Souhlas</strong> (čl. 6/1/a)</td>
+      <td>GPS poloha — zpracována lokálně, neukládáme na server</td>
+    </tr>
+    <tr>
+      <td>Push notifikace (nové matche, zprávy)</td>
+      <td><strong>Souhlas</strong> (čl. 6/1/a)</td>
+      <td>FCM token, obsah notifikace</td>
+    </tr>
+    <tr>
+      <td>Analytika a zlepšování služby</td>
+      <td><strong>Oprávněný zájem</strong> (čl. 6/1/f)</td>
+      <td>Anonymizované události používání, technické údaje</td>
+    </tr>
+    <tr>
+      <td>Správa předplatného</td>
+      <td><strong>Plnění smlouvy</strong> (čl. 6/1/b)</td>
+      <td>Úroveň a doba předplatného (platební údaje zpracovává obchod)</td>
+    </tr>
+    <tr>
+      <td>Prevence zneužití, bezpečnost, blokování a hlášení</td>
+      <td><strong>Oprávněný zájem</strong> (čl. 6/1/f)</td>
+      <td>IP adresa, přihlašovací údaje, hlášení, blokování</td>
+    </tr>
+    <tr>
+      <td>Diagnostika a řešení chyb</td>
+      <td><strong>Oprávněný zájem</strong> (čl. 6/1/f)</td>
+      <td>Chybové logy (anonymizované, auto-mazání po 30 dnech)</td>
+    </tr>
+    <tr>
+      <td>Plnění zákonných povinností</td>
+      <td><strong>Právní povinnost</strong> (čl. 6/1/c)</td>
+      <td>Údaje vyžadované orgány činnými v trestním řízení</td>
+    </tr>
+  </table>
+</section>
+
+<!-- 5 -->
+<section id="s5">
+  <h2><span class="num">5</span> Automatizované zpracování a profilování</h2>
+  <p>Aplikace provádí následující automatizované zpracování:</p>
+
+  <h3>5.1 Algoritmus kompatibility</h3>
+  <p>Na základě vašeho osobnostního profilu a společně lajknutých míst vypočítáváme <strong>procento kompatibility</strong> s jinými uživateli. Tento výpočet ovlivňuje, kteří uživatelé se vám zobrazí jako potenciální matche. Můžete to ovlivnit úpravou svého profilu a preferencí. Výpočet je založen na shodě odpovědí v osobnostním profilu a nezahrnuje citlivé údaje.</p>
+
+  <h3>5.2 Trust Score (skóre důvěryhodnosti)</h3>
+  <p>Systém automaticky upravuje vaše skóre důvěryhodnosti na základě vašeho chování:</p>
+  <ul>
+    <li><strong>Výchozí skóre:</strong> 80 bodů (noví uživatelé)</li>
+    <li><strong>Odměny:</strong> Oboustranně potvrzená schůzka = +5 bodů (max. 100)</li>
+    <li><strong>Penalizace:</strong> Zrušená/nepotvrzená schůzka = progresivní snížení (1. prohřešek: max 60, 2. prohřešek: max 30 + 48h zmrazení, 3.+ prohřešek: 0 = shadow ban)</li>
+    <li><strong>Regenerace:</strong> +1 bod denně bez incidentu (max. 80)</li>
+    <li><strong>Prémiová imunita:</strong> Prémiové účty nejsou penalizovány (zmrazení, shadow ban, snížení viditelnosti)</li>
+  </ul>
+  <p>Nízké skóre může vést k: dočasnému zmrazení účtu (48 h), snížení viditelnosti v seznamu objevování (80 % → 20 % → 0 %) nebo shadow banu. Máte právo namítat proti tomuto automatizovanému rozhodování dle čl. 22 GDPR kontaktováním na <a href="mailto:support@blndly.app">support@blndly.app</a>.</p>
+
+  <h3>5.3 Detekce obličejů</h3>
+  <p>Při nahrávání fotografií se na <strong>vašem zařízení</strong> (nikoliv na serveru) spustí detekce obličejů pomocí technologie Google ML Kit. Pokud je detekován obličej, nahrávání je zablokováno a zobrazí se upozornění. <strong>Žádná data z této analýzy neopouštějí vaše zařízení.</strong> Tato funkce zajišťuje dodržování konceptu „slepého randění" bez fotografií tváří.</p>
+
+  <h3>5.4 Řazení míst v sekci Objevování</h3>
+  <p>Místa zobrazená v sekci Objevování jsou řazena na základě: vaší polohy (vzdálenost), vašich preferencí (kategorie, cenová hladina) a Trust Score autora místa. Tento algoritmus neurčuje, s kým se spárujete — párování závisí výhradně na vzájemných lajcích na stejná místa.</p>
+</section>
+
+<!-- 6 -->
+<section id="s6">
+  <h2><span class="num">6</span> Sdílení údajů s třetími stranami</h2>
+  <p>Vaše osobní údaje sdílíme <strong>výhradně</strong> s následujícími zpracovateli, kteří je potřebují pro poskytování služby:</p>
+
+  <table>
+    <tr><th>Služba</th><th>Společnost</th><th>Účel</th><th>Typ údajů</th><th>Umístění</th></tr>
+    <tr>
+      <td><strong>Supabase</strong></td>
+      <td>Supabase Inc.</td>
+      <td>Databáze, autentizace, úložiště souborů, real-time komunikace</td>
+      <td>Veškeré profilové údaje, zprávy, fotografie, aktivita</td>
+      <td>EU (Frankfurt)</td>
+    </tr>
+    <tr>
+      <td><strong>Firebase Analytics</strong></td>
+      <td>Google LLC</td>
+      <td>Anonymní statistiky používání, sledování obrazovek a událostí</td>
+      <td>Anonymizované události, technické údaje zařízení</td>
+      <td>USA / EU</td>
+    </tr>
+    <tr>
+      <td><strong>Firebase Cloud Messaging</strong></td>
+      <td>Google LLC</td>
+      <td>Doručování push notifikací</td>
+      <td>FCM token, obsah notifikace</td>
+      <td>USA / EU</td>
+    </tr>
+    <tr>
+      <td><strong>Google Sign-In</strong></td>
+      <td>Google LLC</td>
+      <td>Ověření identity při přihlášení přes Google (volitelný způsob)</td>
+      <td>Email, jméno, profilová fotka Google účtu</td>
+      <td>USA / EU</td>
+    </tr>
+    <tr>
+      <td><strong>Google ML Kit</strong></td>
+      <td>Google LLC</td>
+      <td>Detekce obličejů na fotografiích</td>
+      <td><strong>Žádné — zpracování probíhá výhradně na zařízení (on-device)</strong></td>
+      <td>Lokální</td>
+    </tr>
+    <tr>
+      <td><strong>RevenueCat</strong></td>
+      <td>RevenueCat Inc.</td>
+      <td>Správa předplatného a in-app nákupů</td>
+      <td>Anonymní ID uživatele, stav předplatného, typ produktu</td>
+      <td>USA</td>
+    </tr>
+    <tr>
+      <td><strong>Google Play</strong></td>
+      <td>Google LLC</td>
+      <td>Zpracování plateb za předplatné</td>
+      <td>Platební údaje (nemáme k nim přístup — zpracovává výhradně Google)</td>
+      <td>USA / EU</td>
+    </tr>
+  </table>
+
+  <div class="highlight">
+    <strong>Vaše údaje nikdy neprodáváme, nepronajímáme ani neposkytujeme třetím stranám za účelem marketingu, reklamy nebo profilování.</strong> BLNDLY nezobrazuje žádné reklamy.
+  </div>
+
+  <p>Údaje můžeme dále poskytnout:</p>
+  <ul>
+    <li>Orgánům činným v trestním řízení, soudům nebo správním orgánům, pokud to vyžaduje zákon České republiky nebo EU</li>
+    <li>V případě fúze, akvizice nebo prodeje aktiv (s předchozím oznámením uživatelům minimálně 30 dnů předem)</li>
+  </ul>
+</section>
+
+<!-- 7 -->
+<section id="s7">
+  <h2><span class="num">7</span> Předávání údajů mimo EU/EHP</h2>
+  <p>Některé naše zpracovatele (Google LLC, RevenueCat Inc.) sídlí ve Spojených státech amerických. Předávání údajů mimo Evropský hospodářský prostor je zajištěno na základě:</p>
+  <ul>
+    <li><strong>Standardních smluvních doložek EU</strong> (Standard Contractual Clauses, SCC) dle prováděcího rozhodnutí Evropské komise 2021/914</li>
+    <li><strong>EU-U.S. Data Privacy Framework</strong> (pro společnosti certifikované v rámci DPF)</li>
+    <li>Dodatečných technických opatření (šifrování dat při přenosu TLS 1.3 i v klidu AES-256)</li>
+  </ul>
+  <p>Hlavní databáze (Supabase) je umístěna <strong>v EU (Frankfurt, Německo)</strong>, čímž minimalizujeme předávání osobních údajů mimo EU.</p>
+</section>
+
+<!-- 8 -->
+<section id="s8">
+  <h2><span class="num">8</span> Doba uchovávání údajů</h2>
+  <table>
+    <tr><th>Typ údajů</th><th>Doba uchovávání</th></tr>
+    <tr><td>Profilové údaje a osobnostní profil</td><td>Po dobu existence účtu</td></tr>
+    <tr><td>Fotografie (profil, místa)</td><td>Po dobu existence účtu (smazány spolu s účtem)</td></tr>
+    <tr><td>Zprávy v chatu</td><td>Po dobu existence obou účtů v konverzaci</td></tr>
+    <tr><td>Swipovací historie</td><td>Po dobu existence účtu</td></tr>
+    <tr><td>Matche a zpětná vazba ze schůzek</td><td>Po dobu existence účtu</td></tr>
+    <tr><td>Vytvořená místa</td><td>Po dobu existence účtu (smazána s účtem)</td></tr>
+    <tr><td>Trust Score, prohřešky</td><td>Po dobu existence účtu</td></tr>
+    <tr><td>Blokování a hlášení</td><td>Po dobu existence účtu blokujícího/hlásícího</td></tr>
+    <tr><td>Chybové logy</td><td><strong>30 dní</strong> (automatické mazání)</td></tr>
+    <tr><td>Analytické údaje (Firebase)</td><td>Dle nastavení Firebase (standardně 14 měsíců, anonymizované)</td></tr>
+    <tr><td>FCM token</td><td>Do odhlášení nebo smazání účtu (vymazán při sign-out)</td></tr>
+  </table>
+
+  <div class="highlight">
+    <strong>Po smazání účtu</strong> budou veškeré vaše osobní údaje nevratně odstraněny do <strong>30 dnů</strong>. Smazání zahrnuje: profil, fotografie (včetně úložiště), zprávy, swipy, matche, místa, blokování, hlášení, cache kompatibility, stav psaní a FCM token. Mazání probíhá atomickou databázovou transakcí (nebo kaskádově, pokud je to nutné).
+  </div>
+</section>
+
+<!-- 9 -->
+<section id="s9">
+  <h2><span class="num">9</span> Zabezpečení údajů</h2>
+  <p>K ochraně vašich údajů používáme následující technická a organizační opatření:</p>
+
+  <table>
+    <tr><th>Opatření</th><th>Detail</th></tr>
+    <tr><td><strong>Šifrování při přenosu</strong></td><td>TLS 1.3 — veškerá komunikace mezi aplikací a servery je šifrována</td></tr>
+    <tr><td><strong>Šifrování v klidu</strong></td><td>AES-256 na úrovni databáze (Supabase/PostgreSQL)</td></tr>
+    <tr><td><strong>Row Level Security (RLS)</strong></td><td>Databázová pravidla zajišťující, že každý uživatel má přístup pouze ke svým vlastním datům</td></tr>
+    <tr><td><strong>PKCE autentizace</strong></td><td>Proof Key for Code Exchange — bezpečný autentizační tok chráněný proti odposlechu a MITM útokům</td></tr>
+    <tr><td><strong>Hashování hesel</strong></td><td>Hesla jsou hashována algoritmem bcrypt — nikdy je neukládáme v čitelné podobě</td></tr>
+    <tr><td><strong>JWT tokeny</strong></td><td>Časově omezené přístupové tokeny pro API komunikaci, ověřované na straně databáze</td></tr>
+    <tr><td><strong>OTP ověření emailu</strong></td><td>Jednorázové kódy pro ověření emailu při registraci a obnovu hesla</td></tr>
+    <tr><td><strong>SECURITY DEFINER funkce</strong></td><td>Kritické operace (mazání účtu, detekce matchů) běží s elevovanými právy v izolovaných transakcích</td></tr>
+    <tr><td><strong>Detekce připojení</strong></td><td>Automatické monitorování síťového stavu s bezpečným obnovením spojení</td></tr>
+    <tr><td><strong>Ochrana proti zneužití</strong></td><td>Denní limity swipů (100/den pro free uživatele), Trust systém, blokování a hlášení</td></tr>
+  </table>
+
+  <p>Žádné bezpečnostní opatření není absolutní. V případě bezpečnostního incidentu budeme postupovat dle čl. 33 a 34 GDPR — dozorový úřad informujeme do 72 hodin a dotčené uživatele bez zbytečného odkladu.</p>
+</section>
+
+<!-- 10 -->
+<section id="s10">
+  <h2><span class="num">10</span> Vaše práva dle GDPR</h2>
+  <p>Jako subjekt údajů máte dle Nařízení (EU) 2016/679 následující práva:</p>
+
+  <table>
+    <tr><th>Právo</th><th>Článek GDPR</th><th>Popis</th><th>Jak ho uplatnit</th></tr>
+    <tr>
+      <td><strong>Právo na přístup</strong></td>
+      <td>čl. 15</td>
+      <td>Získat potvrzení o zpracování a úplnou kopii svých údajů</td>
+      <td>Nastavení → Export dat (JSON) nebo email</td>
+    </tr>
+    <tr>
+      <td><strong>Právo na opravu</strong></td>
+      <td>čl. 16</td>
+      <td>Opravit nepřesné nebo doplnit neúplné údaje</td>
+      <td>Úprava profilu přímo v Aplikaci</td>
+    </tr>
+    <tr>
+      <td><strong>Právo na výmaz</strong></td>
+      <td>čl. 17</td>
+      <td>„Právo být zapomenut" — nevratné smazání všech vašich údajů</td>
+      <td>Nastavení → Smazat účet</td>
+    </tr>
+    <tr>
+      <td><strong>Právo na omezení zpracování</strong></td>
+      <td>čl. 18</td>
+      <td>Dočasné omezení zpracování (např. při ověřování přesnosti údajů)</td>
+      <td>Email na support@blndly.app</td>
+    </tr>
+    <tr>
+      <td><strong>Právo na přenositelnost</strong></td>
+      <td>čl. 20</td>
+      <td>Získat svá data ve strukturovaném, strojově čitelném formátu (JSON)</td>
+      <td>Nastavení → Export dat</td>
+    </tr>
+    <tr>
+      <td><strong>Právo vznést námitku</strong></td>
+      <td>čl. 21</td>
+      <td>Namítat proti zpracování na základě oprávněného zájmu (analytika, Trust systém, prevence zneužití)</td>
+      <td>Email na support@blndly.app</td>
+    </tr>
+    <tr>
+      <td><strong>Právo odvolat souhlas</strong></td>
+      <td>čl. 7/3</td>
+      <td>Kdykoliv odvolat souhlas (poloha, push notifikace) bez vlivu na zákonnost předchozího zpracování</td>
+      <td>Nastavení zařízení (oprávnění) nebo smazání účtu</td>
+    </tr>
+    <tr>
+      <td><strong>Právo nebýt předmětem automatizovaného rozhodování</strong></td>
+      <td>čl. 22</td>
+      <td>Namítat proti rozhodnutím založeným výhradně na automatizovaném zpracování s právním účinkem (Trust Score penalizace)</td>
+      <td>Email na support@blndly.app</td>
+    </tr>
+    <tr>
+      <td><strong>Právo podat stížnost u dozorového úřadu</strong></td>
+      <td>čl. 77</td>
+      <td>Podat stížnost u ÚOOÚ nebo jiného dozorového úřadu v EU</td>
+      <td>Viz bod 15</td>
+    </tr>
+  </table>
+</section>
+
+<!-- 11 -->
+<section id="s11">
+  <h2><span class="num">11</span> Jak uplatnit svá práva</h2>
+
+  <h3>V Aplikaci (nejrychlejší)</h3>
+  <ul>
+    <li><strong>Export dat:</strong> Nastavení → Export dat → Stáhnout (formát JSON — obsahuje: profil, osobnostní profil, místa, swipy, matche, zprávy)</li>
+    <li><strong>Smazání účtu:</strong> Nastavení → Smazat účet → Potvrdit (nevratné, veškerá data budou odstraněna)</li>
+    <li><strong>Úprava profilu:</strong> Profil → Upravit profil</li>
+    <li><strong>Odvolání souhlasu s polohou:</strong> Nastavení telefonu → Aplikace → BLNDLY → Oprávnění → Poloha → Zakázat</li>
+    <li><strong>Odvolání souhlasu s notifikacemi:</strong> Nastavení telefonu → Oznámení → BLNDLY → Zakázat</li>
+  </ul>
+
+  <h3>Emailem</h3>
+  <p>Pro ostatní žádosti (omezení zpracování, námitka, automatizované rozhodování) pište na:</p>
+  <table>
+    <tr><th>Email</th><td><a href="mailto:support@blndly.app">support@blndly.app</a></td></tr>
+    <tr><th>Předmět</th><td>GDPR žádost — [typ práva]</td></tr>
+    <tr><th>Doba odpovědi</th><td><strong>Do 30 dnů</strong> od doručení (čl. 12/3 GDPR). V odůvodněných případech prodloužení o 2 měsíce (budete informováni).</td></tr>
+    <tr><th>Ověření identity</th><td>Můžeme požádat o potvrzení emailové adresy spojené s vaším účtem</td></tr>
+    <tr><th>Cena</th><td>Zdarma. Při opakovaných nebo zjevně nedůvodných žádostech si můžeme účtovat přiměřený poplatek (čl. 12/5 GDPR).</td></tr>
+  </table>
+</section>
+
+<!-- 12 -->
+<section id="s12">
+  <h2><span class="num">12</span> Soubory cookie a sledovací technologie</h2>
+  <p>Mobilní aplikace BLNDLY <strong>nepoužívá soubory cookie</strong>.</p>
+  <p>Využíváme tyto technologie:</p>
+  <ul>
+    <li><strong>Firebase Analytics</strong> — anonymní statistiky používání (počet uživatelů, frekvence, nejpoužívanější funkce). Nepoužíváme je k identifikaci jednotlivých uživatelů ani k cílení reklam. Můžete analytics zakázat smazáním účtu.</li>
+    <li><strong>SharedPreferences</strong> — lokální úložiště na vašem zařízení pro nastavení (motiv, jazyk). Data neopouštějí zařízení.</li>
+    <li><strong>Cache obrázků</strong> — fotografie míst se dočasně ukládají na zařízení pro rychlejší načítání. Smažete je vymazáním dat Aplikace v nastavení telefonu.</li>
+  </ul>
+  <p><strong>Reklamy:</strong> BLNDLY <strong>nezobrazuje žádné reklamy</strong> a nepoužívá reklamní identifikátor zařízení (Advertising ID / IDFA).</p>
+</section>
+
+<!-- 13 -->
+<section id="s13">
+  <h2><span class="num">13</span> Ochrana dětí a nezletilých</h2>
+  <p>Aplikace BLNDLY je určena <strong>výhradně osobám starším 18 let</strong>.</p>
+  <ul>
+    <li>Při registraci je ověřován rok narození — osoby mladší 18 let se <strong>nemohou zaregistrovat</strong> (systém automaticky zamítne neplatný rok narození).</li>
+    <li>Vědomě neshromažďujeme údaje od osob mladších 18 let.</li>
+    <li>Pokud zjistíme, že jsme shromáždili údaje od osoby mladší 18 let, <strong>neprodleně</strong> je smažeme a účet zrušíme.</li>
+    <li>Pokud máte podezření, že nezletilá osoba používá Aplikaci, kontaktujte nás ihned na <a href="mailto:support@blndly.app">support@blndly.app</a>.</li>
+  </ul>
+</section>
+
+<!-- 14 -->
+<section id="s14">
+  <h2><span class="num">14</span> Změny těchto zásad</h2>
+  <p>Tyto zásady můžeme občas aktualizovat, aby odrážely změny v Aplikaci, zákonné požadavky nebo naše postupy. O změnách vás budeme informovat:</p>
+  <ul>
+    <li><strong>Push notifikací</strong> v Aplikaci</li>
+    <li><strong>Zprávou</strong> v Aplikaci</li>
+    <li>Aktualizací data „Poslední aktualizace" na začátku tohoto dokumentu</li>
+    <li>U <strong>podstatných změn</strong> (rozšíření kategorií údajů, noví zpracovatelé, změna právních základů) budeme informovat <strong>minimálně 14 dní předem</strong></li>
+  </ul>
+  <p>Pokračováním v používání Aplikace po datu účinnosti změn souhlasíte s aktualizovanými zásadami. Pokud nesouhlasíte, máte právo svůj účet kdykoliv smazat (Nastavení → Smazat účet).</p>
+</section>
+
+<!-- 15 -->
+<section id="s15">
+  <h2><span class="num">15</span> Dozorový úřad</h2>
+  <p>Pokud se domníváte, že zpracování vašich údajů porušuje GDPR, máte právo podat stížnost u dozorového úřadu. V České republice je příslušným úřadem:</p>
+  <table>
+    <tr><th>Úřad</th><td><strong>Úřad pro ochranu osobních údajů (ÚOOÚ)</strong></td></tr>
+    <tr><th>Adresa</th><td>Pplk. Sochora 27, 170 00 Praha 7, Česká republika</td></tr>
+    <tr><th>Web</th><td><a href="https://www.uoou.cz" target="_blank" rel="noopener">www.uoou.cz</a></td></tr>
+    <tr><th>Email</th><td><a href="mailto:posta@uoou.cz">posta@uoou.cz</a></td></tr>
+    <tr><th>Telefon</th><td>+420 234 665 111</td></tr>
+    <tr><th>Datová schránka</th><td>qkbaa2n</td></tr>
+  </table>
+  <p>Toto právo můžete uplatnit i u dozorového úřadu v členském státě EU, kde máte bydliště, pracoviště nebo kde k údajnému porušení došlo (čl. 77/1 GDPR).</p>
+</section>
+
+<!-- 16 -->
+<section id="s16">
+  <h2><span class="num">16</span> Kontakt</h2>
+  <p>V případě jakýchkoliv dotazů, žádostí nebo připomínek ohledně ochrany osobních údajů nás kontaktujte:</p>
+  <table>
+    <tr><th>Email</th><td><a href="mailto:support@blndly.app">support@blndly.app</a></td></tr>
+    <tr><th>Předmět</th><td>GDPR žádost / Ochrana osobních údajů / Privacy</td></tr>
+    <tr><th>Doba odpovědi</th><td>Do 30 dnů od doručení žádosti</td></tr>
+    <tr><th>Jazyk</th><td>Čeština, angličtina</td></tr>
+  </table>
+</section>
+
+<footer>
+  <p>&copy; 2026 BLNDLY. Všechna práva vyhrazena.</p>
+  <p>Tento dokument byl vypracován v souladu s Nařízením Evropského parlamentu a Rady (EU) 2016/679 ze dne 27. dubna 2016 o ochraně fyzických osob v souvislosti se zpracováním osobních údajů (<strong>GDPR</strong>) a zákonem č. 110/2019 Sb., o zpracování osobních údajů.</p>
+</footer>
+
+</body>
+</html>

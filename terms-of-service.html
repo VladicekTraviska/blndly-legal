@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLNDLY — Obchodní podmínky</title>
+  <style>
+    :root {
+      --pink: #E91E63;
+      --pink-light: #FCE4EC;
+      --dark: #1a1a2e;
+      --text: #2d2d3a;
+      --text-light: #6b6b80;
+      --bg: #ffffff;
+      --bg-alt: #f8f9fc;
+      --border: #e8e8f0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      max-width: 860px; margin: 0 auto; padding: 32px 24px 64px;
+      line-height: 1.8; color: var(--text); background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      text-align: center; padding: 48px 0 40px;
+      border-bottom: 2px solid var(--border); margin-bottom: 40px;
+    }
+    header .logo { font-size: 2.4em; font-weight: 800; color: var(--pink); letter-spacing: -0.5px; }
+    header h1 { font-size: 1.5em; color: var(--dark); margin-top: 12px; font-weight: 600; }
+    header .meta { color: var(--text-light); font-size: 0.9em; margin-top: 8px; }
+    nav.toc {
+      background: var(--bg-alt); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 24px 28px; margin-bottom: 40px;
+    }
+    nav.toc h3 { font-size: 1em; color: var(--dark); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+    nav.toc ol { padding-left: 20px; }
+    nav.toc li { margin: 6px 0; }
+    nav.toc a { color: var(--pink); text-decoration: none; font-size: 0.95em; }
+    nav.toc a:hover { text-decoration: underline; }
+    section { margin-bottom: 36px; }
+    h2 {
+      font-size: 1.25em; color: var(--dark); font-weight: 700;
+      margin-bottom: 16px; padding-bottom: 8px;
+      border-bottom: 2px solid var(--pink-light);
+      display: flex; align-items: center; gap: 10px;
+    }
+    h2 .num {
+      background: var(--pink); color: white; font-size: 0.75em;
+      width: 28px; height: 28px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    h3 { font-size: 1.05em; color: var(--dark); margin: 20px 0 10px; }
+    p { margin: 10px 0; }
+    ul, ol { margin: 10px 0 10px 24px; }
+    li { margin: 6px 0; }
+    a { color: var(--pink); }
+    strong { color: var(--dark); }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.93em; }
+    th, td { text-align: left; padding: 10px 14px; border: 1px solid var(--border); }
+    th { background: var(--bg-alt); font-weight: 600; color: var(--dark); }
+    .highlight {
+      background: var(--pink-light); border-left: 4px solid var(--pink);
+      padding: 16px 20px; border-radius: 0 var(--radius) var(--radius) 0;
+      margin: 16px 0; font-size: 0.95em;
+    }
+    .highlight strong { color: var(--pink); }
+    footer {
+      margin-top: 48px; padding-top: 24px; border-top: 2px solid var(--border);
+      text-align: center; color: var(--text-light); font-size: 0.85em;
+    }
+    @media (max-width: 600px) {
+      body { padding: 16px 16px 48px; }
+      header { padding: 32px 0 28px; }
+      header .logo { font-size: 1.8em; }
+      header h1 { font-size: 1.2em; }
+      nav.toc { padding: 16px 20px; }
+      table { font-size: 0.85em; }
+      th, td { padding: 8px 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BLNDLY</div>
+  <h1>Obchodní podmínky</h1>
+  <p class="meta">Verze 1.0 &nbsp;·&nbsp; Platné od 26. února 2026 &nbsp;·&nbsp; Poslední aktualizace: 27. února 2026</p>
+</header>
+
+<nav class="toc">
+  <h3>Obsah</h3>
+  <ol>
+    <li><a href="#s1">Přijetí podmínek</a></li>
+    <li><a href="#s2">Popis služby</a></li>
+    <li><a href="#s3">Způsobilost a věkové omezení</a></li>
+    <li><a href="#s4">Registrace a uživatelský účet</a></li>
+    <li><a href="#s5">Uživatelský obsah a licence</a></li>
+    <li><a href="#s6">Zakázané jednání</a></li>
+    <li><a href="#s7">Slepé randění a detekce obličejů</a></li>
+    <li><a href="#s8">Trust systém (skóre důvěryhodnosti)</a></li>
+    <li><a href="#s9">Plánování schůzek</a></li>
+    <li><a href="#s10">Předplatné a platby</a></li>
+    <li><a href="#s11">Charitativní program</a></li>
+    <li><a href="#s12">Blokování, hlášení a moderování</a></li>
+    <li><a href="#s13">Duševní vlastnictví</a></li>
+    <li><a href="#s14">Ochrana osobních údajů</a></li>
+    <li><a href="#s15">Dostupnost služby</a></li>
+    <li><a href="#s16">Omezení odpovědnosti</a></li>
+    <li><a href="#s17">Odškodnění</a></li>
+    <li><a href="#s18">Ukončení a zrušení účtu</a></li>
+    <li><a href="#s19">Změny podmínek</a></li>
+    <li><a href="#s20">Rozhodné právo a řešení sporů</a></li>
+    <li><a href="#s21">Oddělitelnost ustanovení</a></li>
+    <li><a href="#s22">Vyšší moc</a></li>
+    <li><a href="#s23">Úplnost smlouvy</a></li>
+    <li><a href="#s24">Kontakt</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+<section id="s1">
+  <h2><span class="num">1</span> Přijetí podmínek</h2>
+  <p>Tyto Obchodní podmínky (dále jen „<strong>Podmínky</strong>") upravují právní vztah mezi vámi (dále jen „<strong>Uživatel</strong>" nebo „<strong>Vy</strong>") a provozovatelem mobilní aplikace BLNDLY (dále jen „<strong>Provozovatel</strong>", „<strong>My</strong>" nebo „<strong>BLNDLY</strong>").</p>
+  <p>Vytvořením účtu v Aplikaci, přihlášením nebo jakýmkoliv používáním Aplikace potvrzujete, že:</p>
+  <ul>
+    <li>Jste se s těmito Podmínkami seznámili a <strong>bezvýhradně je přijímáte</strong></li>
+    <li>Jste <strong>starší 18 let</strong> a máte plnou způsobilost k právním úkonům</li>
+    <li>Souhlasíte se zpracováním osobních údajů v souladu se <a href="privacy-policy.html">Zásadami ochrany osobních údajů</a></li>
+  </ul>
+  <div class="highlight">
+    <strong>Pokud s těmito Podmínkami nesouhlasíte, nepoužívejte Aplikaci a nevytvářejte si účet.</strong>
+  </div>
+</section>
+
+<!-- 2 -->
+<section id="s2">
+  <h2><span class="num">2</span> Popis služby</h2>
+  <p>BLNDLY je seznamovací aplikace založená na unikátním konceptu <strong>„slepého randění"</strong>. Na rozdíl od tradičních seznamovacích aplikací:</p>
+  <ul>
+    <li><strong>Neswipujete lidi — swipujete místa.</strong> Prohlížíte si zajímavá místa (kavárny, restaurace, parky, kulturní akce atd.) a označujete je jako líbí/nelíbí.</li>
+    <li><strong>Match vzniká přes společná místa.</strong> Pokud se dva uživatelé navzájem „lajknou" a společně jim líbí stejné místo, vznikne propojení (match).</li>
+    <li><strong>Fotografie obličejů jsou zakázány.</strong> Aplikace aktivně blokuje nahrávání fotografií s lidskými obličeji. Poznáváte druhou osobu přes její zájmy, osobnost a komunikaci — ne přes vzhled.</li>
+    <li><strong>Schůzka na společném místě.</strong> Po navázání konverzace si můžete navrhnout schůzku přímo na místě, které vám oběma líbí.</li>
+  </ul>
+  <p>Služba je dostupná jako mobilní aplikace pro zařízení s operačním systémem Android (a v budoucnu iOS).</p>
+</section>
+
+<!-- 3 -->
+<section id="s3">
+  <h2><span class="num">3</span> Způsobilost a věkové omezení</h2>
+  <p>Pro používání Aplikace musíte splňovat <strong>všechny</strong> následující podmínky:</p>
+  <ul>
+    <li><strong>Věk:</strong> Musíte být starší <strong>18 let</strong>. Při registraci ověřujeme rok narození a osobám mladším 18 let neumožňujeme vytvořit účet.</li>
+    <li><strong>Způsobilost:</strong> Máte plnou způsobilost k právním úkonům dle právního řádu vaší země.</li>
+    <li><strong>Pravdivé údaje:</strong> Registrujete se pod svou skutečnou identitou a poskytujete pravdivé informace.</li>
+    <li><strong>Jeden účet:</strong> Každá fyzická osoba smí mít pouze <strong>jeden účet</strong>. Vytváření více účtů je zakázáno.</li>
+    <li><strong>Bez zákazu:</strong> Nebyli jste dříve z Aplikace vyloučeni nebo vám nebyl zablokován přístup.</li>
+  </ul>
+  <div class="highlight">
+    <strong>BLNDLY je určena výhradně osobám starším 18 let.</strong> Pokud zjistíme, že uživatel je mladší 18 let, jeho účet a veškerá data budou neprodleně a nevratně smazány.
+  </div>
+</section>
+
+<!-- 4 -->
+<section id="s4">
+  <h2><span class="num">4</span> Registrace a uživatelský účet</h2>
+
+  <h3>4.1 Způsoby registrace</h3>
+  <p>Účet v Aplikaci si můžete vytvořit dvěma způsoby:</p>
+  <ul>
+    <li><strong>E-mailem a heslem</strong> — zadáte platnou e-mailovou adresu a zvolíte si heslo. Ověření e-mailu probíhá pomocí jednorázového kódu (OTP).</li>
+    <li><strong>Přes Google účet</strong> — přihlásíte se prostřednictvím svého existujícího Google účtu (Google Sign-In). Z Google účtu získáme vaše jméno, e-mailovou adresu a profilovou fotografii.</li>
+  </ul>
+
+  <h3>4.2 Povinnosti uživatele</h3>
+  <ul>
+    <li>Jste odpovědní za <strong>důvěrnost přihlašovacích údajů</strong> a za veškerou aktivitu provedenou pod vaším účtem.</li>
+    <li>Jste povinni udržovat své kontaktní údaje <strong>aktuální a pravdivé</strong>.</li>
+    <li>Nesdílejte své přihlašovací údaje s žádnou třetí osobou.</li>
+    <li>Pokud máte podezření na neoprávněný přístup k vašemu účtu, neprodleně nás kontaktujte na <a href="mailto:support@blndly.app">support@blndly.app</a>.</li>
+  </ul>
+
+  <h3>4.3 Vytvoření profilu</h3>
+  <p>Po registraci vyplníte svůj profil, který zahrnuje základní údaje (jméno, věk, pohlaví, bio), rozšířený osobnostní profil a preference seznamování. Čím úplnější profil, tím přesnější bude algoritmus kompatibility. Profil můžete kdykoliv upravit.</p>
+</section>
+
+<!-- 5 -->
+<section id="s5">
+  <h2><span class="num">5</span> Uživatelský obsah a licence</h2>
+
+  <h3>5.1 Váš obsah</h3>
+  <p>Jako uživatel můžete v Aplikaci vytvářet a sdílet obsah, zejména:</p>
+  <ul>
+    <li>Profilové fotografie a avatar</li>
+    <li>Místa s popisem, fotografiemi a polohou</li>
+    <li>Zprávy v chatu</li>
+    <li>Textové odpovědi na profilové otázky (prompts)</li>
+    <li>Bio a další textové informace v profilu</li>
+  </ul>
+
+  <h3>5.2 Licence k obsahu</h3>
+  <p>Nahráním jakéhokoliv obsahu do Aplikace udělujete BLNDLY <strong>nevýhradní, celosvětovou, bezúplatnou, přenositelnou licenci</strong> k použití, zobrazení, reprodukci a distribuci tohoto obsahu v rámci poskytování a propagace služby BLNDLY. Tato licence:</p>
+  <ul>
+    <li>Je omezena na účely provozování Aplikace a souvisejících služeb</li>
+    <li>Trvá po dobu existence vašeho účtu</li>
+    <li><strong>Zaniká smazáním obsahu nebo účtu</strong> (s výjimkou obsahu sdíleného jinými uživateli před smazáním, např. kopie zpráv v chatu druhé strany)</li>
+    <li>Nezahrnuje právo prodávat váš obsah třetím stranám</li>
+  </ul>
+
+  <h3>5.3 Odpovědnost za obsah</h3>
+  <p>Za veškerý obsah, který v Aplikaci zveřejníte, nesete <strong>plnou odpovědnost</strong>. Prohlašujete, že:</p>
+  <ul>
+    <li>Jste vlastníkem obsahu nebo máte oprávnění ho sdílet</li>
+    <li>Obsah neporušuje autorská práva, ochranné známky ani jiná práva třetích osob</li>
+    <li>Obsah neobsahuje fotografie tváří (viz bod 7 — detekce obličejů)</li>
+    <li>Obsah neporušuje tyto Podmínky ani platné právní předpisy</li>
+  </ul>
+</section>
+
+<!-- 6 -->
+<section id="s6">
+  <h2><span class="num">6</span> Zakázané jednání</h2>
+  <p>Při používání Aplikace je <strong>přísně zakázáno</strong>:</p>
+  <ol>
+    <li><strong>Nepravdivá identita</strong> — vydávat se za jinou osobu, používat cizí identitu nebo falešné informace</li>
+    <li><strong>Obtěžování a šikana</strong> — zastrašování, vyhrožování, ponižování, stalking nebo jakékoliv agresivní chování vůči jiným uživatelům</li>
+    <li><strong>Nenávistné projevy</strong> — obsah propagující diskriminaci na základě rasy, etnicity, národnosti, náboženství, pohlaví, sexuální orientace, postižení, věku nebo jiné chráněné charakteristiky</li>
+    <li><strong>Sexuálně explicitní obsah</strong> — pornografie, nahé fotografie, sexuálně explicitní zprávy nebo nabídky sexuálních služeb</li>
+    <li><strong>Násilí a nebezpečný obsah</strong> — propagace násilí, sebepoškozování, sebevraždy, nebezpečných činností, drog nebo jiných nelegálních látek</li>
+    <li><strong>Spam a komerční využití</strong> — nevyžádaná reklama, propagace produktů nebo služeb, řetězové zprávy, phishing</li>
+    <li><strong>Podvody a finanční zneužití</strong> — romance scams, žádosti o peníze, finanční podvody, catfishing</li>
+    <li><strong>Pokus o obcházení detekce obličejů</strong> — nahrávání fotografií tváří s úmyslným zkreslením, filtrováním nebo maskováním za účelem obejití systému detekce</li>
+    <li><strong>Manipulace se systémem</strong> — zneužívání Trust systému, vytváření falešných matchů, botování, automatizované swipování</li>
+    <li><strong>Vícenásobné účty</strong> — vytváření více než jednoho účtu jednou fyzickou osobou</li>
+    <li><strong>Reverse engineering</strong> — dekompilace, zpětný překlad, modifikace nebo pokus o získání zdrojového kódu Aplikace</li>
+    <li><strong>Narušení bezpečnosti</strong> — hacking, útoky na infrastrukturu, DDoS, SQL injection, pokus o přístup k účtům jiných uživatelů</li>
+    <li><strong>Nelegální obsah</strong> — jakýkoliv obsah porušující české právní předpisy nebo mezinárodní právo, včetně materiálů zneužívajících děti (CSAM)</li>
+    <li><strong>Sdílení osobních údajů třetích osob</strong> — zveřejnění jmen, adres, telefonních čísel nebo jiných osobních údajů osob bez jejich souhlasu</li>
+  </ol>
+
+  <div class="highlight">
+    <strong>Porušení těchto pravidel může vést k okamžitému zablokování účtu, snížení Trust Score, dočasnému zmrazení nebo trvalému vyloučení z Aplikace bez předchozího upozornění a bez nároku na vrácení uhrazených poplatků.</strong>
+  </div>
+</section>
+
+<!-- 7 -->
+<section id="s7">
+  <h2><span class="num">7</span> Slepé randění a detekce obličejů</h2>
+
+  <h3>7.1 Koncept slepého randění</h3>
+  <p>BLNDLY je založena na principu, že se uživatelé poznávají <strong>přes společné zájmy a osobnost</strong>, nikoliv přes fyzický vzhled. Proto je nahrávání fotografií obsahujících lidské obličeje <strong>zakázáno</strong>.</p>
+
+  <h3>7.2 Automatická detekce obličejů</h3>
+  <p>Aplikace využívá technologii <strong>Google ML Kit</strong> ke zpracování fotografií přímo na vašem zařízení (on-device). Před nahráním fotografie na server:</p>
+  <ul>
+    <li>Algoritmus analyzuje fotografii na přítomnost lidských obličejů</li>
+    <li>Pokud je detekován <strong>alespoň jeden obličej</strong>, nahrávání je <strong>automaticky zablokováno</strong></li>
+    <li>Zobrazí se upozornění s vysvětlením, proč fotografie nemůže být nahrána</li>
+    <li><strong>Žádná data z analýzy neopouštějí vaše zařízení</strong> — zpracování probíhá zcela lokálně</li>
+  </ul>
+
+  <h3>7.3 Povolené fotografie</h3>
+  <p>Fotografie smí zobrazovat:</p>
+  <ul>
+    <li>Místa (kavárny, restaurace, parky, výhledy, podniky, kulturní prostory)</li>
+    <li>Jídlo, přírodu, architekturu, objekty</li>
+    <li>Zvířata, zátiší, umělecká díla</li>
+    <li>Profilový avatar (generovaný nebo vlastní ilustrace bez fotografické podoby)</li>
+  </ul>
+  <p>Pokud se domníváte, že detekce obličejů nesprávně zablokovala vaši fotografii (false positive), kontaktujte nás na <a href="mailto:support@blndly.app">support@blndly.app</a>.</p>
+</section>
+
+<!-- 8 -->
+<section id="s8">
+  <h2><span class="num">8</span> Trust systém (skóre důvěryhodnosti)</h2>
+
+  <h3>8.1 Co je Trust Score</h3>
+  <p>Trust Score je numerické hodnocení důvěryhodnosti uživatele na stupnici <strong>0–100 bodů</strong>. Slouží k ochraně komunity před nesprávným chováním a k podpoře seriózního seznamování.</p>
+
+  <h3>8.2 Výchozí hodnota a změny</h3>
+  <table>
+    <tr><th>Událost</th><th>Změna skóre</th></tr>
+    <tr><td>Nový uživatel (výchozí)</td><td><strong>80 bodů</strong></td></tr>
+    <tr><td>Oboustranně potvrzená schůzka</td><td><strong>+5 bodů</strong> (max. 100)</td></tr>
+    <tr><td>Denní regenerace (bez incidentu)</td><td><strong>+1 bod/den</strong> (max. 80)</td></tr>
+    <tr><td>1. prohřešek (zrušená/nepotvrzená schůzka)</td><td>Snížení na max. <strong>60</strong></td></tr>
+    <tr><td>2. prohřešek</td><td>Snížení na max. <strong>30</strong> + <strong>48h zmrazení účtu</strong></td></tr>
+    <tr><td>3.+ prohřešek</td><td>Snížení na <strong>0</strong> = <strong>shadow ban</strong></td></tr>
+  </table>
+
+  <h3>8.3 Důsledky nízkého skóre</h3>
+  <table>
+    <tr><th>Trust Score</th><th>Důsledek</th></tr>
+    <tr><td>81–100</td><td>Plná viditelnost, přednostní zobrazování</td></tr>
+    <tr><td>51–80</td><td>Standardní viditelnost (80 %)</td></tr>
+    <tr><td>21–50</td><td>Snížená viditelnost (20 %), upozornění v profilu</td></tr>
+    <tr><td>1–20</td><td>Minimální viditelnost (5 %), dočasné zmrazení účtu (48 h)</td></tr>
+    <tr><td>0</td><td><strong>Shadow ban</strong> — účet je technicky aktivní, ale není viditelný pro ostatní uživatele</td></tr>
+  </table>
+
+  <h3>8.4 Prémiová imunita</h3>
+  <p>Uživatelé s aktivním placeným předplatným (Silver, Gold, Platinum) <strong>nejsou penalizováni</strong> zmrazením účtu, shadow banem ani snížením viditelnosti. Trust Score se i tak ve výpočtu vede, ale negativní důsledky se neuplatní po dobu aktivního předplatného.</p>
+
+  <h3>8.5 Námitka vůči automatizovanému rozhodování</h3>
+  <p>Trust Score je automatizovaný systém s potenciálním dopadem na váš účet. Máte právo namítat proti rozhodnutím na jeho základě (čl. 22 GDPR). Námitku podáte emailem na <a href="mailto:support@blndly.app">support@blndly.app</a> s předmětem „Námitka — Trust Score". Na vaši námitku odpovíme do 30 dnů.</p>
+</section>
+
+<!-- 9 -->
+<section id="s9">
+  <h2><span class="num">9</span> Plánování schůzek</h2>
+  <p>Po vzniku matche a navázání konverzace si můžete vzájemně navrhnout schůzku:</p>
+  <ul>
+    <li><strong>Místo schůzky</strong> — navrhuje se ze seznamu míst, která jste oba „lajkli"</li>
+    <li><strong>Datum a čas</strong> — navrhuje odesílatel, příjemce potvrdí nebo odmítne</li>
+    <li><strong>Oboustranné potvrzení</strong> — schůzka se považuje za potvrzenou teprve po souhlasu obou stran</li>
+    <li><strong>Zpětná vazba</strong> — po plánované schůzce obě strany potvrdí, zda se schůzka konala (ano/ne). Tato zpětná vazba ovlivňuje Trust Score.</li>
+  </ul>
+
+  <div class="highlight">
+    <strong>Důležité:</strong> BLNDLY je pouze zprostředkovatel kontaktu. Neneseme odpovědnost za průběh schůzek ani za chování uživatelů mimo Aplikaci. Doporučujeme se vždy scházet na veřejných místech a informovat blízkou osobu o svém plánu.
+  </div>
+</section>
+
+<!-- 10 -->
+<section id="s10">
+  <h2><span class="num">10</span> Předplatné a platby</h2>
+
+  <h3>10.1 Bezplatná verze (Free)</h3>
+  <p>Základní použití Aplikace je <strong>zdarma</strong> a zahrnuje:</p>
+  <ul>
+    <li>Vytvoření profilu a osobnostního profilu</li>
+    <li>Prohlížení a swipování míst (limit <strong>100 swipů/den</strong>)</li>
+    <li>Matching a základní chat</li>
+    <li>Vytváření vlastních míst</li>
+    <li>Plánování schůzek</li>
+  </ul>
+
+  <h3>10.2 Prémiové plány</h3>
+  <table>
+    <tr><th>Plán</th><th>Měsíční cena</th><th>Hlavní výhody</th></tr>
+    <tr>
+      <td><strong>Silver</strong></td>
+      <td>6,99 €/měsíc</td>
+      <td>Neomezené swipy, rozšířené filtry, prioritní zobrazování, prémiová imunita Trust Score</td>
+    </tr>
+    <tr>
+      <td><strong>Gold</strong></td>
+      <td>13,99 €/měsíc</td>
+      <td>Vše ze Silver + viditelnost kdo vás lajkl, super lajky, rozšířená statistika, přednostní podpora</td>
+    </tr>
+    <tr>
+      <td><strong>Platinum</strong></td>
+      <td>29,99 €/měsíc</td>
+      <td>Vše z Gold + neomezené super lajky, VIP profil, exkluzivní místa, charitativní příspěvek (viz bod 11)</td>
+    </tr>
+  </table>
+
+  <h3>10.3 Platební podmínky</h3>
+  <ul>
+    <li>Platby jsou zpracovávány <strong>výhradně přes Google Play</strong> (v budoucnu App Store). BLNDLY nemá přístup k údajům o vašich platebních kartách ani bankovních účtech.</li>
+    <li>Předplatné se automaticky obnovuje na konci každého fakturačního období, pokud ho <strong>nezrušíte minimálně 24 hodin před vypršením</strong>.</li>
+    <li>Zrušení předplatného provádíte v nastavení Google Play (nikoliv v Aplikaci).</li>
+    <li>Po zrušení si zachováte prémiové funkce <strong>do konce aktuálního zaplaceného období</strong>.</li>
+  </ul>
+
+  <h3>10.4 Vrácení peněz</h3>
+  <p>Vrácení plateb se řídí pravidly Google Play / App Store. BLNDLY nemá přímý vliv na proces vracení plateb. V odůvodněných případech (technická chyba na naší straně) se pokusíme situaci řešit — kontaktujte <a href="mailto:support@blndly.app">support@blndly.app</a>.</p>
+  <p>Dle směrnice EU 2011/83 o právech spotřebitelů máte právo na <strong>odstoupení od digitálního obsahu do 14 dnů</strong> od zakoupení, pokud jste výslovně nesouhlasili se zahájením poskytování služby před uplynutím lhůty pro odstoupení. Zahájením používání prémiových funkcí berete na vědomí a souhlasíte, že právo na odstoupení zaniká dle čl. 16(m) uvedené směrnice.</p>
+</section>
+
+<!-- 11 -->
+<section id="s11">
+  <h2><span class="num">11</span> Charitativní program</h2>
+  <p>Uživatelé s předplatným <strong>Platinum</strong> přispívají částí svého předplatného na charitativní účely:</p>
+  <ul>
+    <li>Uživatel si při aktivaci předplatného zvolí charitu z nabízeného seznamu</li>
+    <li>Charitativní příspěvek činí předem stanovenou část z měsíčního poplatku</li>
+    <li>Charitu lze kdykoliv změnit v nastavení předplatného</li>
+    <li>BLNDLY zajišťuje převod příspěvků na vybrané charitativní organizace</li>
+  </ul>
+  <p>Konkrétní výše příspěvku, seznam partnerských charit a podmínky charitativního programu budou zveřejněny v Aplikaci.</p>
+</section>
+
+<!-- 12 -->
+<section id="s12">
+  <h2><span class="num">12</span> Blokování, hlášení a moderování</h2>
+
+  <h3>12.1 Blokování uživatelů</h3>
+  <p>Máte právo <strong>kdykoliv zablokovat</strong> jakéhokoliv uživatele. Po zablokování:</p>
+  <ul>
+    <li>Zablokovaný uživatel vás neuvidí v sekci Objevování</li>
+    <li>Existující match a konverzace budou skryty</li>
+    <li>Blokování je vzájemné — ani vy neuvidíte zablokovaného uživatele</li>
+    <li>Zablokovaný uživatel <strong>nebude informován</strong> o tom, že byl zablokován</li>
+  </ul>
+
+  <h3>12.2 Hlášení uživatelů</h3>
+  <p>Pokud narazíte na obsah nebo chování porušující tyto Podmínky, můžete uživatele <strong>nahlásit</strong>. Hlášení zpracujeme v přiměřené lhůtě a přijmeme odpovídající opatření.</p>
+
+  <h3>12.3 Moderování</h3>
+  <p>BLNDLY si vyhrazuje právo:</p>
+  <ul>
+    <li>Odstraňovat obsah porušující tyto Podmínky</li>
+    <li>Dočasně nebo trvale zablokovat účty narušující bezpečnost komunity</li>
+    <li>Upravit nebo omezit funkce účtů, které porušují pravidla</li>
+    <li>Spolupracovat s orgány činnými v trestním řízení v případě podezření na trestnou činnost</li>
+  </ul>
+</section>
+
+<!-- 13 -->
+<section id="s13">
+  <h2><span class="num">13</span> Duševní vlastnictví</h2>
+
+  <h3>13.1 Vlastnictví Aplikace</h3>
+  <p>Aplikace BLNDLY, včetně jejího zdrojového kódu, designu, grafických prvků, loga, ikon, textového obsahu, databázových struktur, algoritmů a dalších součástí, je chráněna <strong>autorským právem</strong> a dalšími právy duševního vlastnictví Provozovatele.</p>
+
+  <h3>13.2 Omezená licence</h3>
+  <p>Udělujeme vám <strong>omezenou, nevýhradní, nepřenositelnou, odvolatelnou licenci</strong> k používání Aplikace pro vaše osobní, nekomerční účely v souladu s těmito Podmínkami. Tato licence vás neopravňuje k:</p>
+  <ul>
+    <li>Kopírování, modifikaci nebo distribuci Aplikace</li>
+    <li>Zpětnému inženýrství, dekompilaci nebo disassembly</li>
+    <li>Vytváření odvozených děl</li>
+    <li>Komerčnímu využití bez písemného souhlasu</li>
+    <li>Odstraňování nebo zakrývání oznámení o autorských právech</li>
+  </ul>
+
+  <h3>13.3 Ochranné známky</h3>
+  <p>Název „BLNDLY", logo a další grafické symboly jsou ochrannými známkami Provozovatele (nebo předmětem přihlášky). Jejich použití bez písemného svolení je zakázáno.</p>
+</section>
+
+<!-- 14 -->
+<section id="s14">
+  <h2><span class="num">14</span> Ochrana osobních údajů</h2>
+  <p>Zpracování osobních údajů se řídí samostatným dokumentem <strong><a href="privacy-policy.html">Zásady ochrany osobních údajů (Privacy Policy)</a></strong>, který je nedílnou součástí těchto Podmínek.</p>
+  <p>Klíčové zásady:</p>
+  <ul>
+    <li><strong>Minimalizace dat</strong> — shromažďujeme pouze údaje nezbytné pro fungování služby</li>
+    <li><strong>Transparentnost</strong> — jasně informujeme o tom, jaké údaje a proč zpracováváme</li>
+    <li><strong>Bezpečnost</strong> — využíváme šifrování (TLS 1.3, AES-256), Row Level Security a dalších opatření</li>
+    <li><strong>Práva subjektů údajů</strong> — garantujeme všechna práva dle GDPR (přístup, oprava, výmaz, přenositelnost atd.)</li>
+    <li><strong>Neprodáváme data</strong> — vaše údaje nikdy neprodáváme, nepronajímáme ani nesdílíme za účelem reklamy</li>
+    <li><strong>Databáze v EU</strong> — hlavní databáze je umístěna v EU (Frankfurt, Německo)</li>
+  </ul>
+</section>
+
+<!-- 15 -->
+<section id="s15">
+  <h2><span class="num">15</span> Dostupnost služby</h2>
+  <p>BLNDLY vynakládá přiměřené úsilí k zajištění nepřetržité dostupnosti Aplikace. Upozorňujeme však, že:</p>
+  <ul>
+    <li>Služba je poskytována „<strong>jak stojí a leží</strong>" (as is) a „<strong>jak je dostupná</strong>" (as available)</li>
+    <li>Nemůžeme zaručit <strong>nepřetržitou a bezchybnou</strong> dostupnost</li>
+    <li>Můžeme provádět <strong>plánovanou údržbu</strong>, při které může být služba dočasně nedostupná</li>
+    <li>Vyhrazujeme si právo <strong>upravit, pozastavit nebo ukončit</strong> jakékoliv funkce Aplikace</li>
+    <li>Neneseme odpovědnost za výpadky způsobené třetími stranami (Supabase, Firebase, Google Play, internetové připojení)</li>
+  </ul>
+</section>
+
+<!-- 16 -->
+<section id="s16">
+  <h2><span class="num">16</span> Omezení odpovědnosti</h2>
+
+  <h3>16.1 Obecné omezení</h3>
+  <p>V maximálním rozsahu povoleném platným právem BLNDLY <strong>neodpovídá</strong> za:</p>
+  <ul>
+    <li><strong>Chování jiných uživatelů</strong> — včetně nepravdivých informací v profilech, neuskutečněných schůzek, podvodného nebo obtěžujícího jednání</li>
+    <li><strong>Škody vzniklé při schůzkách</strong> — BLNDLY je zprostředkovatel kontaktu, nikoliv organizátor schůzek</li>
+    <li><strong>Nepřímé, následné nebo zvláštní škody</strong> — ušlý zisk, ztráta dat, emocionální újma</li>
+    <li><strong>Obsah třetích stran</strong> — informace o místech, recenze, fotografie z externích zdrojů</li>
+    <li><strong>Výpadky služby</strong> — způsobené třetími stranami, vyšší mocí nebo plánovanou údržbou</li>
+    <li><strong>Ztrátu dat</strong> — v důsledku technické poruchy, hackerského útoku nebo vyšší moci (doporučujeme pravidelný export dat)</li>
+  </ul>
+
+  <h3>16.2 Maximální výše odpovědnosti</h3>
+  <p>V případě, že bude shledána odpovědnost BLNDLY, celková výše náhrady škody nepřesáhne <strong>částku rovnající se poplatkům, které jste uhradili BLNDLY za posledních 12 měsíců</strong> před vznikem škody, maximálně však 100 €. V případě bezplatných uživatelů je maximální odpovědnost <strong>0 €</strong>.</p>
+
+  <h3>16.3 Ochrana spotřebitelů</h3>
+  <p>Toto omezení odpovědnosti nemá vliv na vaše zákonná práva spotřebitele dle českého práva, práva EU nebo jakéhokoliv jiného platného právního řádu, která nelze smluvně omezit nebo vyloučit. Zejména nelze vyloučit odpovědnost za škodu způsobenou úmyslně nebo hrubou nedbalostí.</p>
+</section>
+
+<!-- 17 -->
+<section id="s17">
+  <h2><span class="num">17</span> Odškodnění</h2>
+  <p>Souhlasíte s tím, že BLNDLY, jeho provozovatele, zaměstnance, partnery a dodavatele <strong>odškodníte a zbavíte odpovědnosti</strong> za veškeré nároky, škody, náklady a výdaje (včetně přiměřených nákladů na právní zastoupení) vzniklé v důsledku:</p>
+  <ul>
+    <li>Vašeho porušení těchto Podmínek</li>
+    <li>Porušení práv třetích osob (včetně práv duševního vlastnictví a osobnostních práv)</li>
+    <li>Vašeho obsahu nahraného do Aplikace</li>
+    <li>Vašeho protiprávního jednání při používání Aplikace</li>
+  </ul>
+  <p>Tato povinnost přetrvá i po ukončení vašeho účtu.</p>
+</section>
+
+<!-- 18 -->
+<section id="s18">
+  <h2><span class="num">18</span> Ukončení a zrušení účtu</h2>
+
+  <h3>18.1 Zrušení účtu uživatelem</h3>
+  <p>Svůj účet můžete kdykoliv a bez udání důvodu smazat v <strong>Nastavení → Smazat účet</strong>. Smazání je:</p>
+  <ul>
+    <li><strong>Nevratné</strong> — veškerá vaše data budou trvale odstraněna</li>
+    <li><strong>Úplné</strong> — zahrnuje profil, fotografie, zprávy, swipy, matche, místa, Trust Score, blokování a hlášení</li>
+    <li><strong>Provedeno do 30 dnů</strong> — technické zpracování smazání trvá maximálně 30 dní</li>
+  </ul>
+  <p>Smazání účtu <strong>nezruší aktivní předplatné</strong>. Předplatné musíte zrušit samostatně přes Google Play.</p>
+
+  <h3>18.2 Ukončení ze strany BLNDLY</h3>
+  <p>BLNDLY si vyhrazuje právo váš účet <strong>pozastavit nebo trvale zrušit</strong>, pokud:</p>
+  <ul>
+    <li>Porušíte tyto Podmínky (zejména bod 6 — Zakázané jednání)</li>
+    <li>Obdržíme opakovaná hlášení od jiných uživatelů</li>
+    <li>Zjistíme podvodné nebo nebezpečné chování</li>
+    <li>Máte oprávněný důvod se domnívat, že jste mladší 18 let</li>
+    <li>Je to nezbytné z důvodu plnění právních povinností</li>
+  </ul>
+  <p>O pozastavení nebo zrušení vás budeme informovat e-mailem s uvedením důvodu (pokud to zákon nevylučuje). Proti rozhodnutí se můžete odvolat na <a href="mailto:support@blndly.app">support@blndly.app</a>.</p>
+
+  <h3>18.3 Důsledky ukončení</h3>
+  <p>Po ukončení účtu (ať už z vaší nebo naší iniciativy):</p>
+  <ul>
+    <li>Přijdete o přístup k Aplikaci a veškerým funkcím</li>
+    <li>Vaše osobní údaje budou smazány dle Zásad ochrany osobních údajů</li>
+    <li>Licence k vašemu obsahu zaniká (s výjimkou obsahu již sdíleného v chatových konverzacích)</li>
+    <li>Ustanovení těchto Podmínek, která mají ze své povahy přetrvat (odškodnění, omezení odpovědnosti, duševní vlastnictví), zůstávají v platnosti</li>
+  </ul>
+</section>
+
+<!-- 19 -->
+<section id="s19">
+  <h2><span class="num">19</span> Změny podmínek</h2>
+  <p>BLNDLY si vyhrazuje právo tyto Podmínky kdykoliv aktualizovat. O změnách vás budeme informovat:</p>
+  <ul>
+    <li><strong>Push notifikací</strong> v Aplikaci</li>
+    <li><strong>Zprávou</strong> v Aplikaci</li>
+    <li>Aktualizací data „Poslední aktualizace" na začátku tohoto dokumentu</li>
+    <li>U <strong>podstatných změn</strong> (změna cen, nová omezení, změna rozhodného práva) budeme informovat <strong>minimálně 14 dní předem</strong></li>
+  </ul>
+  <p>Pokračováním v používání Aplikace po datu účinnosti změn vyjadřujete souhlas s novým zněním Podmínek. Pokud nesouhlasíte, máte právo svůj účet kdykoliv smazat.</p>
+</section>
+
+<!-- 20 -->
+<section id="s20">
+  <h2><span class="num">20</span> Rozhodné právo a řešení sporů</h2>
+
+  <h3>20.1 Rozhodné právo</h3>
+  <p>Tyto Podmínky se řídí <strong>právním řádem České republiky</strong>, a to zejména:</p>
+  <ul>
+    <li>Zákonem č. 89/2012 Sb., občanský zákoník</li>
+    <li>Zákonem č. 634/1992 Sb., o ochraně spotřebitele</li>
+    <li>Nařízením (EU) 2016/679 (GDPR)</li>
+  </ul>
+
+  <h3>20.2 Příslušnost soudů</h3>
+  <p>Pro řešení sporů z těchto Podmínek jsou příslušné <strong>soudy České republiky</strong>, místně příslušný je soud dle sídla Provozovatele.</p>
+
+  <h3>20.3 Mimosoudní řešení sporů (spotřebitelé)</h3>
+  <p>Pokud jste spotřebitelem ve smyslu zákona o ochraně spotřebitele, máte právo na <strong>mimosoudní řešení spotřebitelských sporů</strong>. Příslušným subjektem je:</p>
+  <table>
+    <tr><th>Orgán</th><td><strong>Česká obchodní inspekce (ČOI)</strong></td></tr>
+    <tr><th>Adresa</th><td>Štěpánská 567/15, 120 00 Praha 2</td></tr>
+    <tr><th>Web</th><td><a href="https://www.coi.cz" target="_blank" rel="noopener">www.coi.cz</a></td></tr>
+    <tr><th>Email</th><td><a href="mailto:podatelna@coi.cz">podatelna@coi.cz</a></td></tr>
+  </table>
+  <p>Spotřebitelé z <strong>EU</strong> mohou využít platformu pro online řešení sporů (ODR): <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">https://ec.europa.eu/consumers/odr</a></p>
+
+  <h3>20.4 Ochrana spotřebitelů dle jurisdikce</h3>
+  <p>Tyto Podmínky nemají vliv na vaše zákonná práva spotřebitele dle platných právních předpisů vaší země bydliště, která nelze smluvně omezit. Zejména:</p>
+  <ul>
+    <li><strong>EU/EHP:</strong> Směrnice 2011/83/EU o právech spotřebitelů, směrnice 93/13/EHS o nepřiměřených podmínkách ve spotřebitelských smlouvách</li>
+    <li><strong>Spojené království:</strong> Consumer Rights Act 2015</li>
+    <li><strong>Kalifornie (USA):</strong> California Consumer Legal Remedies Act</li>
+    <li><strong>Brazílie:</strong> Código de Defesa do Consumidor (CDC)</li>
+    <li><strong>Kanada:</strong> příslušné provinciální zákony na ochranu spotřebitele</li>
+    <li><strong>Austrálie:</strong> Australian Consumer Law (Competition and Consumer Act 2010)</li>
+  </ul>
+</section>
+
+<!-- 21 -->
+<section id="s21">
+  <h2><span class="num">21</span> Oddělitelnost ustanovení</h2>
+  <p>Pokud bude jakékoliv ustanovení těchto Podmínek shledáno neplatným, neúčinným nebo nevymahatelným příslušným soudem nebo orgánem, <strong>nemá to vliv</strong> na platnost a vymahatelnost zbývajících ustanovení. Neplatné ustanovení bude nahrazeno ustanovením, které se svým účelem a ekonomickým smyslem nejvíce blíží původnímu záměru.</p>
+</section>
+
+<!-- 22 -->
+<section id="s22">
+  <h2><span class="num">22</span> Vyšší moc</h2>
+  <p>BLNDLY neodpovídá za neplnění nebo prodlení v plnění svých závazků z těchto Podmínek, pokud je způsobeno okolnostmi <strong>vyšší moci</strong> (force majeure), zejména:</p>
+  <ul>
+    <li>Přírodní katastrofy (zemětřesení, povodně, epidemie, pandemie)</li>
+    <li>Válka, terorismus, občanské nepokoje, embargo</li>
+    <li>Výpadek elektrické energie, internetu nebo telekomunikačních sítí</li>
+    <li>Kybernetický útok většího rozsahu (DDoS, ransomware)</li>
+    <li>Změna právních předpisů znemožňující poskytování služby</li>
+    <li>Výpadek služeb třetích stran (Supabase, Firebase, Google Cloud), na kterých závisí provoz Aplikace</li>
+  </ul>
+  <p>V případě vyšší moci vás budeme neprodleně informovat a vynaložíme přiměřené úsilí k obnovení služby v co nejkratší době.</p>
+</section>
+
+<!-- 23 -->
+<section id="s23">
+  <h2><span class="num">23</span> Úplnost smlouvy</h2>
+  <p>Tyto Podmínky společně se <a href="privacy-policy.html">Zásadami ochrany osobních údajů</a> představují <strong>úplnou dohodu</strong> mezi vámi a Provozovatelem ohledně používání Aplikace BLNDLY. Nahrazují veškeré předchozí dohody, ústní i písemné, týkající se stejného předmětu.</p>
+  <p>Skutečnost, že Provozovatel neuplatní jakékoliv právo nebo ustanovení z těchto Podmínek, neznamená vzdání se tohoto práva.</p>
+</section>
+
+<!-- 24 -->
+<section id="s24">
+  <h2><span class="num">24</span> Kontakt</h2>
+  <p>V případě jakýchkoliv dotazů, připomínek nebo stížností ohledně těchto Obchodních podmínek nás kontaktujte:</p>
+  <table>
+    <tr><th>Provozovatel</th><td>BLNDLY</td></tr>
+    <tr><th>Sídlo</th><td>Hradec Králové, Česká republika</td></tr>
+    <tr><th>Email</th><td><a href="mailto:support@blndly.app">support@blndly.app</a></td></tr>
+    <tr><th>Předmět emailu</th><td>Obchodní podmínky / Terms of Service</td></tr>
+    <tr><th>Doba odpovědi</th><td>Do 30 dnů od doručení</td></tr>
+    <tr><th>Jazyk</th><td>Čeština, angličtina</td></tr>
+  </table>
+</section>
+
+<footer>
+  <p>&copy; 2026 BLNDLY. Všechna práva vyhrazena.</p>
+  <p>Tyto Obchodní podmínky byly vypracovány v souladu s právním řádem České republiky, zákonem č. 89/2012 Sb. (občanský zákoník), zákonem č. 634/1992 Sb. (o ochraně spotřebitele) a Nařízením Evropského parlamentu a Rady (EU) 2016/679 (<strong>GDPR</strong>).</p>
+</footer>
+
+</body>
+</html>
